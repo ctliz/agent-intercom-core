@@ -13,6 +13,10 @@ The shared security policy kernel and protocol primitives for the [Agent Interco
 
 Only the broker-capable adapters connect to or start the shared Broker. Core is pulled in as a dependency of whichever adapters you install. Orchestrator is an optional lifecycle component and is not part of the Broker compatibility set.
 
+## Community adapters
+
+- [DSH Agent Intercom](https://github.com/likemusic/dsh-agent-intercom) — community DeepSeek Harness plugin that connects to the local Agent Intercom v4 broker (`dsh_intercom_list`, `dsh_intercom_send`, `dsh_intercom_ask`, `dsh_intercom_reply`). It uses the existing broker and does not start or replace one. Tested with DSH 0.2.2-rc.1 and Pi 1.10.0. MIT-licensed and not maintained under the `@ctliz/*` namespace.
+
 ## Maintenance & Upstream Provenance
 
 - **Maintained by `ctliz`**: This distribution is maintained independently by [ctliz](https://github.com/ctliz).
