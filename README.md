@@ -13,6 +13,8 @@ The shared security policy kernel and protocol primitives for the [Agent Interco
 
 Only the broker-capable adapters connect to or start the shared Broker. Core is pulled in as a dependency of whichever adapters you install. Orchestrator is an optional lifecycle component and is not part of the Broker compatibility set.
 
+See [session delivery by adapter](docs/session-delivery.md) for what happens when an incoming message reaches an idle or busy session, and how replies are returned.
+
 ## Maintenance & Upstream Provenance
 
 - **Maintained by `ctliz`**: This distribution is maintained independently by [ctliz](https://github.com/ctliz).
